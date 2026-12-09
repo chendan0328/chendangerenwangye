@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 - 教育专家简介</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bgMusic" loop>
+        <source src="music.mp3" type="audio/mpeg">
+    </audio>
+
+    <header>
+        <div class="header-container">
+            <h1>陈丹</h1>
+            <p class="subtitle">教育学教授 · 课程与教学论专家</p>
+            <nav>
+                <a href="index.html" class="active">首页</a>
+                <a href="expertise.html">研究领域</a>
+                <a href="biography.html">个人简介</a>
+                <a href="schedule.html">讲座安排</a>
+                <a href="contact.html">联系</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="profile-intro">
+            <div class="photo-box">
+                <img src="photo.jpg" alt="个人照片" class="profile-photo">
+            </div>
+            <div class="info-box">
+                <h2>个人简介</h2>
+                <p><strong>职称：</strong>高级物理教师</p>
+                <p><strong>研究方向：</strong>课程与教学论、教师教育、基础教育改革</p>
+                <p><strong>专长：</strong>长期从事物理课程教学、教师专业发展、基础教育课程改革研究，在课堂教学设计、学习评价、校本课程开发、教师培训体系构建等方面积累了丰富的理论与实践 experience。主持多项国家级、省部级教育科研课题，研究成果广泛应用于中小学教学改进与教师发展项目。</p>
+                <p>学术主张“以学定教、以评促学”，注重将教育理论与一线课堂实践相结合，倡导基于证据的教学改进与教师反思性实践。</p>
+                <p class="note">（此处为节选，完整简介请见“个人简介”页）</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2030 陈丹 · 个人学术主页</p>
+    </footer>
+
+    <script>
+        document.addEventListener('click', function initMusic() {
+            const audio = document.getElementById('bgMusic');
+            audio.volume = 0.4;
+            audio.play().catch(function(){});
+            document.removeEventListener('click', initMusic);
+        }, { once: true });
+    </script>
+</body>
+</html>
